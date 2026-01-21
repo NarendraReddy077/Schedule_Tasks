@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import Navbar from "../components/Navbar";
-import FilterBar from "../components/FilterBar";
+import Filterbar from "../components/Filterbar";
 import TaskCard from "../components/TaskCard";
 import TaskModal from "../components/TaskModal";
 import { TaskProvider, useTasks } from "../context/TaskContext";
@@ -43,7 +43,7 @@ const DashboardContent = () => {
             </button>
           </div>
 
-          <FilterBar filters={filters} setFilters={setFilters} />
+          <Filterbar filters={filters} setFilters={setFilters} />
 
           {loading ? (
             <div className="mt-12 text-center">
